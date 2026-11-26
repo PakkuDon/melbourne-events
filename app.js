@@ -103,7 +103,6 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     initialView:
       document.body.clientWidth > mdBreakpoint ? "timeGridWeek" : "listWeek",
-    // events is defined in events.js and included in index.html
     eventClick: (info) => {
       showEventDetails(popoverElement, info.event);
     },
