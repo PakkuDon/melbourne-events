@@ -1,5 +1,33 @@
 const events = [
   {
+    title: "Midsumma Carnival",
+    start: "2027-01-17T11:00:00+11:00",
+    end: "2027-01-17T21:00:00+11:00",
+    description: "",
+    tags: ["Free", "Festival"],
+    links: [
+      {
+        label: "Website",
+        url: "https://www.midsumma.org.au/whats-on/events/midsumma-carnival/",
+      },
+    ],
+    location: "Alexandra Gardens",
+  },
+  {
+    title: "Midsumma Festival",
+    start: "2027-01-17",
+    end: "2027-02-08",
+    description: "",
+    tags: ["Festival"],
+    links: [
+      {
+        label: "Website",
+        url: "https://www.midsumma.org.au/",
+      },
+    ],
+    location: "Various locations around Melbourne",
+  },
+  {
     title: "Sidney Myer Free Concert: Under the Canopy",
     start: "2027-02-12T19:30:00+11:00",
     end: "2027-02-12T21:30:00+11:00",
@@ -84,6 +112,20 @@ const events = [
     location: "Royal Botanic Gardens Victoria",
   },
   {
+    title: "Antipodes Festival",
+    start: "2027-02-27",
+    end: "2027-02-29",
+    description: "",
+    tags: ["Festival", "Free", "Outdoor"],
+    links: [
+      {
+        label: "Website",
+        url: "https://www.antipodesfestival.com.au/",
+      },
+    ],
+    location: "Lonsdale Street precinct",
+  },
+  {
     title: "Live at the Gardens: Fat Freddy's Drop",
     start: "2027-03-04T17:00:00+11:00",
     end: "2027-03-04T22:30:00+11:00",
@@ -112,6 +154,20 @@ const events = [
     location: "Royal Botanic Gardens Victoria",
   },
   {
+    title: "Melbourne Food and Wine Festival",
+    start: "2027-03-05",
+    end: "2027-03-22",
+    description: "",
+    tags: ["Festival", "Food"],
+    links: [
+      {
+        label: "Website",
+        url: "https://www.melbournefoodandwine.com.au/",
+      },
+    ],
+    location: "Various locations around Melbourne",
+  },
+  {
     title: "Live at the Gardens: Leon Bridges",
     startRecur: "2027-03-06",
     endRecur: "2027-03-08",
@@ -126,6 +182,36 @@ const events = [
       },
     ],
     location: "Royal Botanic Gardens Victoria",
+  },
+  {
+    title: "Baker's Dozen",
+    startRecur: "2027-03-20",
+    endRecur: "2027-03-22",
+    startTime: "10:00:00+10:00",
+    endTime: "15:00:00+10:00",
+    description: "Part of Melbourne Food and Wine Festival",
+    tags: ["Food", "Market", "Free", "Outdoor"],
+    links: [
+      {
+        label: "Website",
+        url: "https://www.melbournefoodandwine.com.au/events/bakers-dozen/",
+      },
+    ],
+    location: "Fed Square",
+  },
+  {
+    title: "Melbourne International Comedy Festival",
+    start: "2027-03-24",
+    end: "2027-04-19",
+    description: "",
+    tags: ["Festival", "Comedy"],
+    links: [
+      {
+        label: "Website",
+        url: "https://www.comedyfestival.com.au/",
+      },
+    ],
+    location: "Various locations around Melbourne",
   },
   {
     title: "Disney's THE LION KING",
