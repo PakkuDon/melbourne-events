@@ -1,5 +1,47 @@
 const events = [
   {
+    title: "Nintendo Pop-Up Store",
+    start: "2027-01-08",
+    end: "2027-02-09",
+    description: "",
+    tags: ["Gaming"],
+    links: [
+      {
+        label: "Website",
+        url: "https://www.nintendo.com/au/nintendo-pop-up-store-melbourne/",
+      },
+    ],
+    location: "City Square",
+  },
+  {
+    title: "The Very Hungry Caterpillar",
+    start: "2027-01-09",
+    end: "2027-01-12",
+    description: "",
+    tags: ["Theatre", "Family and kids"],
+    links: [
+      {
+        label: "Website",
+        url: "https://www.athenaeumtheatre.com.au/shows/the-very-hungry-caterpillar-3",
+      },
+    ],
+    location: "Athenaeum Theatre",
+  },
+  {
+    title: "DOG MAN: THE MUSICAL",
+    start: "2027-01-14",
+    end: "2027-01-18",
+    description: "",
+    tags: ["Musical", "Theatre", "Family and kids"],
+    links: [
+      {
+        label: "Website",
+        url: "https://www.athenaeumtheatre.com.au/shows/dog-man-the-musical",
+      },
+    ],
+    location: "Athenaeum Theatre",
+  },
+  {
     title: "Midsumma Carnival",
     start: "2027-01-17T11:00:00+11:00",
     end: "2027-01-17T21:00:00+11:00",
@@ -26,6 +68,20 @@ const events = [
       },
     ],
     location: "Various locations around Melbourne",
+  },
+  {
+    title: "Alice in Wonderland",
+    start: "2027-01-20",
+    end: "2027-01-25",
+    description: "",
+    tags: ["Theatre", "Family and kids"],
+    links: [
+      {
+        label: "Website",
+        url: "https://www.athenaeumtheatre.com.au/shows/alice-in-wonderland-asc",
+      },
+    ],
+    location: "Athenaeum Theatre",
   },
   {
     title: "Sidney Myer Free Concert: Under the Canopy",
@@ -126,6 +182,20 @@ const events = [
     location: "Lonsdale Street precinct",
   },
   {
+    title: "Live at the Gardens: En Vogue",
+    start: "2027-02-28T17:00:00+11:00",
+    end: "2027-02-28T22:30:00+11:00",
+    description: "",
+    tags: ["Music", "Performance", "Outdoor"],
+    links: [
+      {
+        label: "Website",
+        url: "https://liveatthegardens.com.au/events/envogue/",
+      },
+    ],
+    location: "Royal Botanic Gardens Victoria",
+  },
+  {
     title: "Live at the Gardens: Fat Freddy's Drop",
     start: "2027-03-04T17:00:00+11:00",
     end: "2027-03-04T22:30:00+11:00",
@@ -179,6 +249,20 @@ const events = [
       {
         label: "Website",
         url: "https://liveatthegardens.com.au/events/leonbridges/",
+      },
+    ],
+    location: "Royal Botanic Gardens Victoria",
+  },
+  {
+    title: "Live at the Gardens: Disco Club: March 2027",
+    start: "2027-03-12T17:00:00+11:00",
+    end: "2027-03-12T22:30:00+11:00",
+    description: "",
+    tags: ["Music", "Performance", "Outdoor"],
+    links: [
+      {
+        label: "Website",
+        url: "https://liveatthegardens.com.au/events/discoclubfestival/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -240,6 +324,20 @@ const events = [
       },
     ],
     location: "The Ian Potter Centre: NGV Australia",
+  },
+  {
+    title: "Little Shop of Horrors",
+    start: "2027-05-05",
+    end: "2027-05-17",
+    description: "",
+    tags: ["Musical", "Theatre"],
+    links: [
+      {
+        label: "Website",
+        url: "https://www.athenaeumtheatre.com.au/shows/little-shop-of-horrors",
+      },
+    ],
+    location: "Athenaeum Theatre",
   },
   {
     title: "The Curious Case of Benjamin Button: The Musical",
