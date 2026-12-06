@@ -92,7 +92,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/carlandericsmobiledisco/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -106,7 +106,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/djshadow/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -134,7 +134,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/fatfreddysdrop/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -148,7 +148,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/theavalanches/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -178,7 +178,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/leonbridges/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",

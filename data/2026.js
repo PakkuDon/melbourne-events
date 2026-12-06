@@ -1774,7 +1774,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/renfairrave/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -1802,7 +1802,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/pushover/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -1889,7 +1889,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/six60/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -1959,7 +1959,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/dmas/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -2002,7 +2002,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/catpower/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -2016,7 +2016,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/dizzeerascal/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -2030,7 +2030,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/wolfalice/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
@@ -2044,7 +2044,7 @@ const events = [
     links: [
       {
         label: "Website",
-        url: "https://www.liveatthegardens.com.au/",
+        url: "https://liveatthegardens.com.au/events/hoodoogurus/",
       },
     ],
     location: "Royal Botanic Gardens Victoria",
