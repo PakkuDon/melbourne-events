@@ -340,6 +340,34 @@ const events = [
     location: "Athenaeum Theatre",
   },
   {
+    title: "The Big Design Market",
+    start: "2027-05-21",
+    end: "2027-05-24",
+    description: "",
+    tags: ["Market"],
+    links: [
+      {
+        label: "Website",
+        url: "https://melbourne.thebigdesignmarket.com/",
+      },
+    ],
+    location: "Royal Exhibition Building",
+  },
+  {
+    title: "The Little Food Market",
+    start: "2027-07-16",
+    end: "2027-07-19",
+    description: "",
+    tags: ["Market"],
+    links: [
+      {
+        label: "Website",
+        url: "https://thelittlefoodmarket.com/melbourne",
+      },
+    ],
+    location: "Royal Exhibition Building",
+  },
+  {
     title: "The Curious Case of Benjamin Button: The Musical",
     start: "2027-09-03",
     end: "2027-10-03",
@@ -352,6 +380,20 @@ const events = [
       },
     ],
     location: "Playhouse Theatre",
+  },
+  {
+    title: "The Big Design Market",
+    start: "2027-12-03",
+    end: "2027-12-06",
+    description: "",
+    tags: ["Market"],
+    links: [
+      {
+        label: "Website",
+        url: "https://melbourne.thebigdesignmarket.com/",
+      },
+    ],
+    location: "Royal Exhibition Building",
   },
 ];
 
