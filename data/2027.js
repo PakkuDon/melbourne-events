@@ -84,6 +84,48 @@ const events = [
     location: "Athenaeum Theatre",
   },
   {
+    title: "Thelma Plum Candlelight Concert",
+    start: "2027-02-09T20:30:00+11:00",
+    end: "2027-02-09T21:30:00+11:00",
+    description: "",
+    tags: ["Free", "Music", "Outdoor"],
+    links: [
+      {
+        label: "Website",
+        url: "https://fedsquare.com/events/thelma-plum-candlelight-concert",
+      },
+    ],
+    location: "Fed Square",
+  },
+  {
+    title: "Drifting Clouds Candlelight Concert",
+    start: "2027-02-10T20:30:00+11:00",
+    end: "2027-02-10T21:30:00+11:00",
+    description: "",
+    tags: ["Free", "Music", "Outdoor"],
+    links: [
+      {
+        label: "Website",
+        url: "https://fedsquare.com/events/drifting-clouds-candlelight-concert",
+      },
+    ],
+    location: "Fed Square",
+  },
+  {
+    title: "The Necks @ Fed Square",
+    start: "2027-02-12T19:00:00+11:00",
+    end: "2027-02-12T21:00:00+11:00",
+    description: "",
+    tags: ["Free", "Music", "Outdoor"],
+    links: [
+      {
+        label: "Website",
+        url: "https://fedsquare.com/events/the-necks",
+      },
+    ],
+    location: "Fed Square",
+  },
+  {
     title: "Sidney Myer Free Concert: Under the Canopy",
     start: "2027-02-12T19:30:00+11:00",
     end: "2027-02-12T21:30:00+11:00",
@@ -96,6 +138,20 @@ const events = [
       },
     ],
     location: "Sidney Myer Music Bowl",
+  },
+  {
+    title: "Garage Band feat. The Gnomes + Salmon Sisters",
+    start: "2027-02-13T17:00:00+11:00",
+    end: "2027-02-13T21:30:00+11:00",
+    description: "",
+    tags: ["Free", "Music", "Outdoor"],
+    links: [
+      {
+        label: "Website",
+        url: "https://fedsquare.com/events/garage-band",
+      },
+    ],
+    location: "Fed Square",
   },
   {
     title: "Sidney Myer Free Concert: The Call of Adventure",
@@ -166,6 +222,20 @@ const events = [
       },
     ],
     location: "Royal Botanic Gardens Victoria",
+  },
+  {
+    title: "Tinariwen + Altin Gün",
+    start: "2027-02-27T19:00:00+11:00",
+    end: "2027-02-27T21:00:00+11:00",
+    description: "",
+    tags: ["Free", "Music", "Outdoor"],
+    links: [
+      {
+        label: "Website",
+        url: "https://fedsquare.com/events/tinariwen-altin-gun",
+      },
+    ],
+    location: "Fed Square",
   },
   {
     title: "Antipodes Festival",
