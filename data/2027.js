@@ -1,5 +1,22 @@
 const events = [
   {
+    title: "Summer Night Market | Queen Victoria Market",
+    startTime: "17:00:00+11:00",
+    endTime: "22:00:00+11:00",
+    startRecur: "2027-01-06",
+    endRecur: "2027-02-25",
+    daysOfWeek: [3],
+    description: "",
+    tags: ["Market", "Outdoor"],
+    links: [
+      {
+        label: "Website",
+        url: "https://thenightmarket.com.au/",
+      },
+    ],
+    location: "Queen Victoria Market",
+  },
+  {
     title: "Nintendo Pop-Up Store",
     start: "2027-01-08",
     end: "2027-02-09",
